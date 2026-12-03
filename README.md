@@ -1,6 +1,6 @@
 <!-- Avatar / Header -->
 <p align="center">
-  <img src="./avatar.jpg" alt="CaterSec logo" width="120" />
+  <img src="./avatar.jpg" alt="CaterSec logo" width="200" />
 </p>
 
 <h1 align="center">CaterSec — Ethical Hacker / ASIR Student</h1>
