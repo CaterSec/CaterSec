@@ -3,13 +3,14 @@
   <img src="./avatar.jpg" alt="CaterSec logo" width="200" />
 </p>
 
-<h1 align="center">CaterSec — Ethical Hacker / ASIR Student</h1>
+<h1 align="center">CaterSec — Blue Team / Ciberseguridad</h1>
 <p align="center">
-  Portable Cyberdeck (Raspberry Pi 5) • Pentesting • Infra & DevSecOps • IoT / Hardware hacking
+  SIEM & Detección • Hardening • Portable Cyberdeck (Raspberry Pi 5) • Infra & DevSecOps
 </p>
 
 <!-- Badges profesionales -->
 <p align="center">
+  <img alt="Wazuh" src="https://img.shields.io/badge/SIEM-Wazuh-1abc9c?logo=wazuh&logoColor=white" />
   <img alt="Kali Linux" src="https://img.shields.io/badge/OS-Kali_Linux-blue?logo=kalilinux&logoColor=white" />
   <img alt="Docker" src="https://img.shields.io/badge/Tools-Docker-0db7ed?logo=docker&logoColor=white" />
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" />
@@ -19,11 +20,15 @@
 ---
 
 ## 🔭 Sobre mí
-Soy CaterSec, estudiante de ciberseguridad y desarrolladora de soluciones portátiles de auditoría (Ciberdeck “KrakenAnzen”). Me especializo en pentesting, automatización con scripts y despliegue de infraestructura segura.
+Soy CaterSec, técnica en Administración de Sistemas Informáticos en Red (ASIR) orientada a la **ciberseguridad defensiva (Blue Team)**. Vengo del mundo de los sistemas, las redes y las comunicaciones, y lo complemento con laboratorios propios donde ataco mis entornos para aprender a detectarlo y responder.
 
-- 🛠 **Tecnologías:** Kali Linux, Docker, Python, Bash, Git, Netdata, Portainer.
-- 🔐 **Enfoque:** Seguridad ofensiva, hardening de sistemas y automatización de procesos.
-- 🧩 **Proyecto destacado:** [catersecCyberdeck](https://github.com/CaterSec/catersecCyberdeck) (Ciberdeck Raspberry Pi 5).
+- 🛡️ **Enfoque:** Blue Team — monitorización, detección y respuesta a incidentes y hardening de sistemas, con base ofensiva para entender cómo piensa el atacante.
+- 📡 **SIEM:** laboratorio con **Wazuh** en VirtualBox: servidor SIEM, agente en Ubuntu y máquina atacante Kali para generar ataques y validar las alertas.
+- 🧪 **Laboratorios:** Proxmox, Windows Server y Linux.
+- 🛠 **Tecnologías:** Wazuh, Kali Linux, Docker, Python, Bash, Git, Netdata, Portainer.
+- 🧩 **Proyecto destacado:** [catersecCyberdeck](https://github.com/CaterSec/catersecCyberdeck) — estación portátil de auditoría y monitorización sobre Raspberry Pi 5.
+- 🎓 **Formación:** CFGS ASIR · DFIR (INCIBE) · Ciberseguridad (UNED).
+- 🎯 **Ahora mismo:** ampliando el laboratorio SIEM con nuevos escenarios de ataque y detección.
 
 ---
 
@@ -43,4 +48,3 @@ Si quieres contactar conmigo para hablar de ciberseguridad o proyectos:
 ---
 
 Gracias por visitar mi perfil.
-
